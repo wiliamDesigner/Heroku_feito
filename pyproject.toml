@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "book_store"
+version = "0.1.0"
+description = "Projeto Django com models e serializers"
+authors = ["Seu Nome <seu@email.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.12"
+django = "^5.0"
+djangorestframework = "^3.15"
+django-extensions = "^3.2"
+django-debug-toolbar = "^4.3"
+factory-boy = "^3.3"
+whitenoise = "^6.12.0"
+gunicorn = "^25.3.0"
+psycopg2-binary = "^2.9"  # 👈 ESSA LINHA RESOLVE TUDO
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
